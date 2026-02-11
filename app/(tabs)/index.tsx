@@ -1188,14 +1188,14 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   photoFrame: {
-    width: 120,
-    height: 120,
+    width: 180,
+    height: 200,
     backgroundColor: GAME_THEME.colors.background,
     overflow: 'hidden',
   },
   photoImage: {
     width: '100%',
-    height: '100%',
+    height: '120%',
   },
   gifFrame: {
     width: 120,
@@ -1224,7 +1224,7 @@ const styles = StyleSheet.create({
   },
   flipHint: {
     position: 'absolute',
-    bottom: -20,
+    bottom: -50,
     flexDirection: 'row',
     alignItems: 'center',
     gap: 4,
